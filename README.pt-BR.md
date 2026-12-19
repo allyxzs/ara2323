@@ -14,7 +14,9 @@ Mapeie um circuito e escolha áreas distintas de descanso e brincadeira.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2323/actions).
 
